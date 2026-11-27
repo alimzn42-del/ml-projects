@@ -225,3 +225,9 @@ joblib.dump(gs2.best_estimator_, "../models/ai4i_hgb.joblib")
 ## Note on method
 
 We split **after** the processing, so the encoding learned from the 80% that includes the validation set — a minor indulgence. The more rigorous approach is for it to learn from the 60% alone.
+
+## Environment and data
+
+- **Environment:** the PyTorch environment (Python 3.13 with torch, scikit-learn, pandas, matplotlib, Jupyter).
+- **Data:** AI4I 2020 Predictive Maintenance (UCI dataset 601) — <https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset>. Unzip it into `data/`.
+- **Local setup notes:** see `ENVIRONMENTS.md` in the workspace root (not part of this repo).

@@ -189,3 +189,9 @@ The coverage numbers are the ones that matter commercially: contacting one custo
 **Segmentation.** The RFM + K-Means work reappears at the end of the notebook, now on `recency`/`n_inv`/`total` from this feature table, with the same `log1p`-then-scale ordering that Section A established.
 
 **What is saved.** `models/clv_retail.joblib` holds the fitted classifier, the fitted regressor, the feature list and the cut date together, so a prediction can be reproduced without re-running the notebook. `models/clv_retail_meta.json` holds the headline metrics above.
+
+## Environment and data
+
+- **Environment:** the PyTorch environment (Python 3.13 with torch, scikit-learn, pandas, matplotlib, Jupyter).
+- **Data:** Online Retail II (UCI dataset 502) — <https://archive.ics.uci.edu/dataset/502/online+retail+ii>. Unzip it into `data/`.
+- **Local setup notes:** see `ENVIRONMENTS.md` in the workspace root (not part of this repo).

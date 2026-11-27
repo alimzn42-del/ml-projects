@@ -250,3 +250,10 @@ Sample rate: one second (deliberately faster than needed — `resample` can go d
 - Measure the sensor's time constant from the cooldown curve (63% of the distance)
 - The heater: the most important missing piece — with no measured input there is no modelling and no prediction
 - A unified inspection function (that displays and does not decide)
+
+## Environment and data
+
+- **Environment:** the PyTorch environment (Python 3.13 with torch, scikit-learn, pandas, matplotlib, Jupyter).
+- **Data:** Daily minimum temperatures, Melbourne (mirror in jbrownlee/Datasets) — <https://raw.githubusercontent.com/jbrownlee/Datasets/master/daily-min-temperatures.csv>. The notebook downloads it. `data/heat_log.csv` is my own sensor log and is in the repo.
+- **Serial logger:** `src/serial_logger.py` needs `pyserial`. It uses `PORT = "COM3"` (Windows). On Linux the port is `/dev/ttyUSBx` or `/dev/ttyACMx`; under WSL the USB device must first be attached with `usbipd` on Windows before Linux can see it.
+- **Local setup notes:** see `ENVIRONMENTS.md` in the workspace root (not part of this repo).

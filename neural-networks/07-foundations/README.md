@@ -21,3 +21,9 @@ download=True)` — nothing needs fetching by hand.
 The two projects that grew out of this folder now live on their own:
 - [09-jena-climate](../09-jena-climate/) — temperature forecasting with recurrent networks
 - [10-arabic-reviews](../10-arabic-reviews/) — unhappy-guest detection with AraBERT
+
+## Environment and data
+
+- **Environment:** `CIFAR-10.ipynb` and `first.ipynb` need the PyTorch environment (Python 3.13 with torch, torchvision). **`test.ipynb` needs a TensorFlow/Keras environment.**
+- **Data:** CIFAR-10 and CIFAR-100 (University of Toronto) — <https://www.cs.toronto.edu/~kriz/cifar.html>. torchvision downloads them into `data/` (`download=True`), or unpack the `.tar.gz` archives into `data/`.
+- **Local setup notes:** see `ENVIRONMENTS.md` in the workspace root (not part of this repo).

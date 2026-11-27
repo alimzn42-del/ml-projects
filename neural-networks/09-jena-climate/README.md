@@ -87,3 +87,9 @@ model.load_state_dict(ckpt["state_dict"]); model.eval()
 # input: 96 consecutive gap-free hours × 11 features, scaled with ckpt["scaler"] (train numbers!)
 # output is scaled: T = y_hat * T_std + T_mean
 ```
+
+## Environment and data
+
+- **Environment:** the PyTorch environment (Python 3.13 with torch, scikit-learn, pandas, matplotlib, Jupyter).
+- **Data:** Jena Climate 2009–2016 (Max Planck Institute for Biogeochemistry) — <https://storage.googleapis.com/tensorflow/tf-keras-datasets/jena_climate_2009_2016.csv.zip>. Unzip it into `data/`.
+- **Local setup notes:** see `ENVIRONMENTS.md` in the workspace root (not part of this repo).

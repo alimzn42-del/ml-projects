@@ -642,3 +642,9 @@ alone, once.**
   tighter bottleneck
 - `tensorflow` is now available in `.venv313` — needed for architectures `sklearn`
   cannot express
+
+## Environment and data
+
+- **Environment:** the PyTorch environment (Python 3.13 with torch, scikit-learn, pandas, matplotlib, Jupyter).
+- **Data:** NSL-KDD (University of New Brunswick / CIC) — <https://www.unb.ca/cic/datasets/nsl.html>. Unzip it into `data/`.
+- **Local setup notes:** see `ENVIRONMENTS.md` in the workspace root (not part of this repo).

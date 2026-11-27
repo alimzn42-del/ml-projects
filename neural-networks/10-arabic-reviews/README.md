@@ -74,3 +74,9 @@ models/                    trained weights and training histories
 EVALUATION.md              full evaluation report
 DELIVERY.md                project delivery notes: problems, fixes, lessons
 ```
+
+## Environment and data
+
+- **Environment:** the PyTorch environment (Python 3.13 with torch, scikit-learn, pandas, transformers, sentencepiece, matplotlib, Jupyter).
+- **Data:** HARD — Hotel Arabic Reviews Dataset — <https://github.com/elnagara/HARD-Arabic-Dataset>. Extract it into `data/hard/`.
+- **Local setup notes:** see `ENVIRONMENTS.md` in the workspace root (not part of this repo).

@@ -256,3 +256,10 @@ Every time you choose based on a set, you have leaked information about it into 
 2. **The aggregate metric hides and misleads** — in the regression (band dissection) and in the classification (accuracy vs the matrix). In both cases it would have led to a wrong decision.
 3. **The simpler one generalised better** — the linear model beat the forest on RMSE, twice.
 4. **A hypothesis is tested, not believed** — noise, capping and features: three plausible hypotheses, all falsified by measurement in five minutes each.
+
+## Environment and data
+
+- **Environment:** the PyTorch environment (Python 3.13 with torch, scikit-learn, pandas, matplotlib, Jupyter).
+- **Data:** `01-regression-metrics-california.ipynb` downloads California Housing through scikit-learn.
+- **Data:** NASA C-MAPSS Turbofan Engine Degradation (NASA PCoE) — <https://phm-datasets.s3.amazonaws.com/NASA/6.+Turbofan+Engine+Degradation+Simulation+Data+Set.zip>. Unzip it, then unzip the inner `CMAPSSData.zip` into `data/`.
+- **Local setup notes:** see `ENVIRONMENTS.md` in the workspace root (not part of this repo).

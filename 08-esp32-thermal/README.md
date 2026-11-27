@@ -21,3 +21,9 @@ else — it is the one file in this folder worth committing.
 
 This README becomes the full write-up when the project is finished, following the
 pattern of projects 01–04.
+
+## Environment and data
+
+- **Environment:** the PyTorch environment (Python 3.13 with torch, scikit-learn, pandas, matplotlib, Jupyter).
+- **Data:** `data/thermal_log.csv` is my own ESP32 log and is in the repo.
+- **Local setup notes:** see `ENVIRONMENTS.md` in the workspace root (not part of this repo).

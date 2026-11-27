@@ -1,0 +1,2 @@
+# Normalize line endings: the repo stores LF; Windows checkouts may have CRLF.
+* text=auto
